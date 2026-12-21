@@ -1,0 +1,9 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+
+pretrained_ecapa/
+dataset/
+vysledky/
+.DS_Storegit
